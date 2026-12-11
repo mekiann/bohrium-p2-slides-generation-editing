@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1264" height="980" viewBox="0 0 1264 980">
+<rect width="1264" height="980" fill="#eef1f5"/>
+<rect x="16" y="16" width="400" height="225" rx="8" fill="#ffffff"/>
+<rect x="16" y="16" width="400" height="7" fill="#0f4c81"/>
+<text x="34" y="58" font-family="sans-serif" font-size="17" font-weight="bold" fill="#0f4c81">Porous carbon anodes for sodium-ion</text>
+<text x="34" y="82" font-family="sans-serif" font-size="17" font-weight="bold" fill="#0f4c81">batteries</text>
+<text x="34" y="134" font-family="sans-serif" font-size="12.5" fill="#333">Example Author — group meeting</text>
+<text x="34" y="154" font-family="sans-serif" font-size="12.5" fill="#333">Based on: Example et al., J. Example Mater. 2026 (fictiona</text>
+<text x="34" y="174" font-family="sans-serif" font-size="12.5" fill="#333">Evidence: Paper title page</text>
+<text x="34" y="194" font-family="sans-serif" font-size="12.5" fill="#333">1 / 9</text>
+<text x="402" y="229" text-anchor="end" font-family="sans-serif" font-size="12" fill="#5a5a6e">1 / 10</text>
+<rect x="432" y="16" width="400" height="225" rx="8" fill="#ffffff"/>
+<rect x="432" y="16" width="400" height="7" fill="#0f4c81"/>
+<text x="450" y="58" font-family="sans-serif" font-size="17" font-weight="bold" fill="#0f4c81">Sodium is abundant, but graphite</text>
+<text x="450" y="82" font-family="sans-serif" font-size="17" font-weight="bold" fill="#0f4c81">stores almost no sodium</text>
+<text x="450" y="134" font-family="sans-serif" font-size="12.5" fill="#333">Motivation</text>
+<text x="450" y="154" font-family="sans-serif" font-size="12.5" fill="#333">Evidence: §1 Introduction</text>
+<text x="450" y="174" font-family="sans-serif" font-size="12.5" fill="#333">2 / 9</text>
+<text x="450" y="194" font-family="sans-serif" font-size="12.5" fill="#333">•  Na abundance ~2.3% in crust vs Li ~0.002% — cost driver</text>
+<text x="450" y="214" font-family="sans-serif" font-size="12.5" fill="#333">•  Graphite capacity for Na &lt; 35 mAh/g (intercalation is t</text>
+<text x="818" y="229" text-anchor="end" font-family="sans-serif" font-size="12" fill="#5a5a6e">2 / 10</text>
+<rect x="848" y="16" width="400" height="225" rx="8" fill="#ffffff"/>
+<rect x="848" y="16" width="400" height="7" fill="#0f4c81"/>
+<text x="866" y="58" font-family="sans-serif" font-size="17" font-weight="bold" fill="#0f4c81">Question: does micropore volume,</text>
+<text x="866" y="82" font-family="sans-serif" font-size="17" font-weight="bold" fill="#0f4c81">not surface area, set capacity?</text>
+<text x="866" y="134" font-family="sans-serif" font-size="12.5" fill="#333">Research question</text>
+<text x="866" y="154" font-family="sans-serif" font-size="12.5" fill="#333">Evidence: §1–§2; Fig. 1</text>
+<text x="866" y="174" font-family="sans-serif" font-size="12.5" fill="#333">3 / 9</text>
+<text x="866" y="194" font-family="sans-serif" font-size="12.5" fill="#333">•  Prior work correlates capacity with BET area, with wide</text>
+<text x="866" y="214" font-family="sans-serif" font-size="12.5" fill="#333">•  Hypothesis: Na fills micropores (&lt;2 nm); mesopores only</text>
+<text x="1234" y="229" text-anchor="end" font-family="sans-serif" font-size="12" fill="#5a5a6e">3 / 10</text>
+<rect x="16" y="257" width="400" height="225" rx="8" fill="#ffffff"/>
+<rect x="16" y="257" width="400" height="7" fill="#0f4c81"/>
+<text x="34" y="299" font-family="sans-serif" font-size="17" font-weight="bold" fill="#0f4c81">One precursor, one knob: activation</text>
+<text x="34" y="323" font-family="sans-serif" font-size="17" font-weight="bold" fill="#0f4c81">time tunes pores only</text>
+<text x="34" y="375" font-family="sans-serif" font-size="12.5" fill="#333">Method</text>
+<text x="34" y="395" font-family="sans-serif" font-size="12.5" fill="#333">Evidence: §3 Methods; Table 1</text>
+<text x="34" y="415" font-family="sans-serif" font-size="12.5" fill="#333">4 / 9</text>
+<text x="34" y="435" font-family="sans-serif" font-size="12.5" fill="#333">•  Phenolic resin carbonised at 1300 °C, CO₂ activation 0–</text>
+<text x="34" y="455" font-family="sans-serif" font-size="12.5" fill="#333">•  Pore structure: N₂ sorption + SAXS; chemistry checked b</text>
+<text x="402" y="470" text-anchor="end" font-family="sans-serif" font-size="12" fill="#5a5a6e">4 / 10</text>
+<rect x="432" y="257" width="400" height="225" rx="8" fill="#ffffff"/>
+<rect x="432" y="257" width="400" height="7" fill="#0f4c81"/>
+<text x="450" y="299" font-family="sans-serif" font-size="17" font-weight="bold" fill="#0f4c81">Capacity tracks micropore volume</text>
+<text x="450" y="323" font-family="sans-serif" font-size="17" font-weight="bold" fill="#0f4c81">(R² = 0.93) — BET area does not</text>
+<text x="450" y="375" font-family="sans-serif" font-size="12.5" fill="#333">Result 1</text>
+<text x="450" y="395" font-family="sans-serif" font-size="12.5" fill="#333">Evidence: §4.1; Fig. 3; Table 2; Erratum 2026-03</text>
+<text x="450" y="415" font-family="sans-serif" font-size="12.5" fill="#333">5 / 9</text>
+<text x="450" y="435" font-family="sans-serif" font-size="12.5" fill="#333">•  Best sample PC-4: 342 mAh/g at C/10, micropore volume 0</text>
+<text x="450" y="455" font-family="sans-serif" font-size="12.5" fill="#333">•  BET area peaks at PC-6 (1480 m²/g) but capacity falls t</text>
+<text x="818" y="470" text-anchor="end" font-family="sans-serif" font-size="12" fill="#5a5a6e">5 / 10</text>
+<rect x="848" y="257" width="400" height="225" rx="8" fill="#ffffff"/>
+<rect x="848" y="257" width="400" height="7" fill="#0f4c81"/>
+<text x="866" y="299" font-family="sans-serif" font-size="17" font-weight="bold" fill="#0f4c81">Rate capability is set by</text>
+<text x="866" y="323" font-family="sans-serif" font-size="17" font-weight="bold" fill="#0f4c81">mesopores, a separate knob</text>
+<text x="866" y="375" font-family="sans-serif" font-size="12.5" fill="#333">Result 2</text>
+<text x="866" y="395" font-family="sans-serif" font-size="12.5" fill="#333">Evidence: §4.3; Table 2</text>
+<text x="866" y="415" font-family="sans-serif" font-size="12.5" fill="#333">6 / 9</text>
+<text x="866" y="435" font-family="sans-serif" font-size="12.5" fill="#333">•  PC-6 keeps 74% at 2C (highest of the series) despite lo</text>
+<text x="866" y="455" font-family="sans-serif" font-size="12.5" fill="#333">Sample | Micropore vol. (cm³/g) | C/10 (mAh/g) | 2C (mAh/g</text>
+<text x="1234" y="470" text-anchor="end" font-family="sans-serif" font-size="12" fill="#5a5a6e">6 / 10</text>
+<rect x="16" y="498" width="400" height="225" rx="8" fill="#ffffff"/>
+<rect x="16" y="498" width="400" height="7" fill="#0f4c81"/>
+<text x="34" y="540" font-family="sans-serif" font-size="17" font-weight="bold" fill="#0f4c81">Operando SAXS shows micropores fill</text>
+<text x="34" y="564" font-family="sans-serif" font-size="17" font-weight="bold" fill="#0f4c81">below 0.1 V</text>
+<text x="34" y="616" font-family="sans-serif" font-size="12.5" fill="#333">Mechanism</text>
+<text x="34" y="636" font-family="sans-serif" font-size="12.5" fill="#333">Evidence: §4.4; Fig. 5; Fig. 6</text>
+<text x="34" y="656" font-family="sans-serif" font-size="12.5" fill="#333">7 / 9</text>
+<text x="34" y="676" font-family="sans-serif" font-size="12.5" fill="#333">•  SAXS micropore signal drops 38% between 0.1 V and 0.01 </text>
+<text x="34" y="696" font-family="sans-serif" font-size="12.5" fill="#333">•  No Na metal signal in ²³Na NMR at full sodiation (no pl</text>
+<text x="402" y="711" text-anchor="end" font-family="sans-serif" font-size="12" fill="#5a5a6e">7 / 10</text>
+<rect x="432" y="498" width="400" height="225" rx="8" fill="#ffffff"/>
+<rect x="432" y="498" width="400" height="7" fill="#0f4c81"/>
+<text x="450" y="540" font-family="sans-serif" font-size="17" font-weight="bold" fill="#0f4c81">Backup: pore-size distributions for</text>
+<text x="450" y="564" font-family="sans-serif" font-size="17" font-weight="bold" fill="#0f4c81">all 12 carbons</text>
+<text x="450" y="616" font-family="sans-serif" font-size="12.5" fill="#333">Backup</text>
+<text x="450" y="636" font-family="sans-serif" font-size="12.5" fill="#333">Evidence: §3.2; Fig. S2</text>
+<text x="450" y="656" font-family="sans-serif" font-size="12.5" fill="#333">8 / 10</text>
+<text x="450" y="676" font-family="sans-serif" font-size="12.5" fill="#333">•  NLDFT distributions from N₂ sorption; micropore peak 0.</text>
+<text x="450" y="696" font-family="sans-serif" font-size="12.5" fill="#333">•  Kept as backup for questions; not in the 10-minute flow</text>
+<text x="818" y="711" text-anchor="end" font-family="sans-serif" font-size="12" fill="#5a5a6e">8 / 10</text>
+<rect x="848" y="498" width="400" height="225" rx="8" fill="#ffffff"/>
+<rect x="848" y="498" width="400" height="7" fill="#0f4c81"/>
+<text x="866" y="540" font-family="sans-serif" font-size="17" font-weight="bold" fill="#0f4c81">Limits: half-cells only, no</text>
+<text x="866" y="564" font-family="sans-serif" font-size="17" font-weight="bold" fill="#0f4c81">full-cell or cost data yet</text>
+<text x="866" y="616" font-family="sans-serif" font-size="12.5" fill="#333">Limitations</text>
+<text x="866" y="636" font-family="sans-serif" font-size="12.5" fill="#333">Evidence: §5 Discussion</text>
+<text x="866" y="656" font-family="sans-serif" font-size="12.5" fill="#333">8 / 9</text>
+<text x="866" y="676" font-family="sans-serif" font-size="12.5" fill="#333">•  All data vs Na metal; full-cell energy density not demo</text>
+<text x="866" y="696" font-family="sans-serif" font-size="12.5" fill="#333">•  First-cycle efficiency 68% for PC-4 — needs pre-sodiati</text>
+<text x="1234" y="711" text-anchor="end" font-family="sans-serif" font-size="12" fill="#5a5a6e">9 / 10</text>
+<rect x="16" y="739" width="400" height="225" rx="8" fill="#ffffff"/>
+<rect x="16" y="739" width="400" height="7" fill="#0f4c81"/>
+<text x="34" y="781" font-family="sans-serif" font-size="17" font-weight="bold" fill="#0f4c81">Design rule: maximise micropore</text>
+<text x="34" y="805" font-family="sans-serif" font-size="17" font-weight="bold" fill="#0f4c81">volume, then add mesopores for rate</text>
+<text x="34" y="857" font-family="sans-serif" font-size="12.5" fill="#333">Conclusion</text>
+<text x="34" y="877" font-family="sans-serif" font-size="12.5" fill="#333">Evidence: §6 Conclusions</text>
+<text x="34" y="897" font-family="sans-serif" font-size="12.5" fill="#333">9 / 9</text>
+<text x="34" y="917" font-family="sans-serif" font-size="12.5" fill="#333">•  342 mAh/g at C/10 (PC-4) with a single-precursor, singl</text>
+<text x="34" y="937" font-family="sans-serif" font-size="12.5" fill="#333">•  Next: full-cell test vs layered-oxide cathode; pre-sodi</text>
+<text x="402" y="952" text-anchor="end" font-family="sans-serif" font-size="12" fill="#5a5a6e">10 / 10</text>
+</svg>

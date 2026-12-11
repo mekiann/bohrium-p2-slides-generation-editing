@@ -1,0 +1,59 @@
+{
+  "old": "/tmp/deckkit-test/sample-v1.pptx",
+  "new": "/tmp/deckkit-test/sample-v2.pptx",
+  "old_slides": 9,
+  "new_slides": 10,
+  "changes": [
+    {
+      "type": "modified",
+      "slide": 5,
+      "was_slide": 5,
+      "title": "Capacity tracks micropore volume (R² = 0.93) — BET area does not",
+      "removed_text": [
+        "Capacity tracks micropore volume (R² = 0.93), not BET area",
+        "Evidence: §4.1; Fig. 3; Table 2"
+      ],
+      "added_text": [
+        "Capacity tracks micropore volume (R² = 0.93) — BET area does not",
+        "Evidence: §4.1; Fig. 3; Table 2; Erratum 2026-03"
+      ],
+      "notes_changed": false
+    },
+    {
+      "type": "modified",
+      "slide": 6,
+      "was_slide": 6,
+      "title": "Rate capability is set by mesopores, a separate knob",
+      "removed_text": [
+        "Table 2 (excerpt) — capacity at C/10 and 2C. Source: paper Table 2.",
+        "•  PC-6 keeps 74% at 2C despite lower total capacity — mesopores aid transport  [§4.3, Table 2]"
+      ],
+      "added_text": [
+        "•  PC-6 keeps 74% at 2C (highest of the series) despite lower total capacity — mesopores aid transport  [§4.3, Table 2]",
+        "PC-4R (repeat) | 0.30 | 338 | 207 | 61%",
+        "Table 2 (excerpt, updated) — capacity at C/10 and 2C. Source: paper Table 2 + erratum."
+      ],
+      "notes_changed": false
+    },
+    {
+      "type": "added",
+      "slide": 8,
+      "title": "Backup: pore-size distributions for all 12 carbons"
+    },
+    {
+      "type": "moved",
+      "from": 8,
+      "to": 9,
+      "title": "Limits: half-cells only, no full-cell or cost data yet"
+    },
+    {
+      "type": "modified",
+      "slide": 10,
+      "was_slide": 9,
+      "title": "Design rule: maximise micropore volume, then add mesopores for rate",
+      "removed_text": [],
+      "added_text": [],
+      "notes_changed": true
+    }
+  ]
+}

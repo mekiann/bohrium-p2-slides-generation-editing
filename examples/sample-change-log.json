@@ -1,0 +1,76 @@
+{
+  "in": "/tmp/deckkit-test/sample-v1.pptx",
+  "out": "/tmp/deckkit-test/sample-v2.pptx",
+  "operations": [
+    {
+      "step": 1,
+      "op": "set_title",
+      "reason": "Advisor: make the contrast explicit in the claim",
+      "slide": 5,
+      "before": "Capacity tracks micropore volume (R² = 0.93), not BET area",
+      "after": "Capacity tracks micropore volume (R² = 0.93) — BET area does not"
+    },
+    {
+      "step": 2,
+      "op": "replace_text",
+      "reason": "Reviewer asked which sample retains best; scoped to slide 6 only",
+      "scope": 6,
+      "old": "keeps 74% at 2C",
+      "new": "keeps 74% at 2C (highest of the series)",
+      "replacements": 1
+    },
+    {
+      "step": 3,
+      "op": "set_table",
+      "reason": "Add repeat-batch row from erratum; values copied, not recomputed",
+      "slide": 6,
+      "rows": 5
+    },
+    {
+      "step": 4,
+      "op": "add_slide",
+      "reason": "Anticipated question on distribution width",
+      "after": 7,
+      "title": "Backup: pore-size distributions for all 12 carbons",
+      "note": "slide-number footers after insertion point need renumber op or rebuild"
+    },
+    {
+      "step": 5,
+      "op": "set_evidence",
+      "reason": "Erratum added after first draft",
+      "slide": 5,
+      "evidence": [
+        "§4.1",
+        "Fig. 3",
+        "Table 2",
+        "Erratum 2026-03"
+      ]
+    },
+    {
+      "step": 6,
+      "op": "set_notes",
+      "reason": "Timing rehearsal",
+      "slide": 10
+    }
+  ],
+  "touched_slides": [
+    5,
+    6,
+    8,
+    10
+  ],
+  "structural_change": true,
+  "untouched_slides_verified": [],
+  "changed_slides": [],
+  "titles_before": {
+    "1": "Porous carbon anodes for sodium-ion batteries",
+    "2": "Sodium is abundant, but graphite stores almost no sodium",
+    "3": "Question: does micropore volume, not surface area, set capacity?",
+    "4": "One precursor, one knob: activation time tunes pores only",
+    "5": "Capacity tracks micropore volume (R² = 0.93), not BET area",
+    "6": "Rate capability is set by mesopores, a separate knob",
+    "7": "Operando SAXS shows micropores fill below 0.1 V",
+    "8": "Limits: half-cells only, no full-cell or cost data yet",
+    "9": "Design rule: maximise micropore volume, then add mesopores for rate"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "_note": "EXAMPLE edit instructions for examples/sample-outline.json deck. Each op is scoped; reasons are recorded in the change log.",
+  "operations": [
+    {
+      "op": "set_title",
+      "reason": "Advisor: make the contrast explicit in the claim",
+      "slide": 5,
+      "text": "Capacity tracks micropore volume (R² = 0.93) — BET area does not"
+    },
+    {
+      "new": "keeps 74% at 2C (highest of the series)",
+      "old": "keeps 74% at 2C",
+      "op": "replace_text",
+      "reason": "Reviewer asked which sample retains best; scoped to slide 6 only",
+      "slide": 6
+    },
+    {
+      "op": "set_table",
+      "reason": "Add repeat-batch row from erratum; values copied, not recomputed",
+      "slide": 6,
+      "table": {
+        "caption": "Table 2 (excerpt, updated) — capacity at C/10 and 2C. Source: paper Table 2 + erratum.",
+        "rows": [
+          [
+            "Sample",
+            "Micropore vol. (cm³/g)",
+            "C/10 (mAh/g)",
+            "2C (mAh/g)",
+            "Retention"
+          ],
+          [
+            "PC-2",
+            "0.18",
+            "271",
+            "149",
+            "55%"
+          ],
+          [
+            "PC-4",
+            "0.31",
+            "342",
+            "212",
+            "62%"
+          ],
+          [
+            "PC-6",
+            "0.27",
+            "268",
+            "198",
+            "74%"
+          ],
+          [
+            "PC-4R (repeat)",
+            "0.30",
+            "338",
+            "207",
+            "61%"
+          ]
+        ]
+      }
+    },
+    {
+      "after": 7,
+      "op": "add_slide",
+      "reason": "Anticipated question on distribution width",
+      "spec": {
+        "bullets": [
+          {
+            "source": "§3.2, Fig. S2",
+            "text": "NLDFT distributions from N₂ sorption; micropore peak 0.8–1.2 nm"
+          },
+          {
+            "source": "—",
+            "text": "Kept as backup for questions; not in the 10-minute flow"
+          }
+        ],
+        "claim": "Backup: pore-size distributions for all 12 carbons",
+        "evidence": [
+          "§3.2",
+          "Fig. S2"
+        ],
+        "role": "Backup",
+        "talk_track": "Only if asked about distribution width."
+      }
+    },
+    {
+      "evidence": [
+        "§4.1",
+        "Fig. 3",
+        "Table 2",
+        "Erratum 2026-03"
+      ],
+      "op": "set_evidence",
+      "reason": "Erratum added after first draft",
+      "slide": 5
+    },
+    {
+      "append": "Rehearsal note: slow down on the design rule; it is the takeaway.",
+      "op": "set_notes",
+      "reason": "Timing rehearsal",
+      "slide": 10
+    }
+  ]
+}

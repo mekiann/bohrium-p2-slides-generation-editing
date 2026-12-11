@@ -1,0 +1,61 @@
+{
+  "_note": "EXAMPLE result.json for the fictional sample deck — format illustration only.",
+  "case_id": "example-case",
+  "status": "complete",
+  "task_summary": "Group meeting, 10 min, 9 slides + 1 backup after edits, no template supplied",
+  "deliverables": {
+    "deck": "deck.pptx",
+    "preview_html": "preview.html",
+    "preview_svg": "contact-sheet.svg",
+    "outline": "outline.json",
+    "evidence_map": "evidence-map.json",
+    "verify_report": "verify-report.json",
+    "change_log": "change-log.json",
+    "change_list_md": "change-list.md"
+  },
+  "slides": [
+    {
+      "slide": 5,
+      "role": "Result 1",
+      "claim": "Capacity tracks micropore volume (R² = 0.93) — BET area does not",
+      "evidence": [
+        "§4.1",
+        "Fig. 3",
+        "Table 2",
+        "Erratum 2026-03"
+      ],
+      "figures": [
+        {
+          "label": "Fig. 3",
+          "mode": "cite-original",
+          "source": "Paper Fig. 3 (§4.1)"
+        }
+      ],
+      "uncertainty": null
+    }
+  ],
+  "sources": [
+    "examples/sample-outline.json (fictional demo paper)"
+  ],
+  "verification": {
+    "verdict": "PASS",
+    "issues": [],
+    "warnings": [
+      "slide 5: text tight in 'claim-title' (est. 0.99x)"
+    ]
+  },
+  "changes": [
+    {
+      "step": 1,
+      "op": "set_title",
+      "slide": 5,
+      "reason": "Advisor: make the contrast explicit"
+    }
+  ],
+  "uncertainty": [
+    "Fig. 3 raw points not tabulated; cited as placeholder, not redrawn"
+  ],
+  "limitations": [
+    "Overflow check is an estimate, not a pixel render"
+  ]
+}

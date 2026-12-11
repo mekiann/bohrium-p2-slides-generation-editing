@@ -1,0 +1,233 @@
+{
+  "_note": "EXAMPLE ONLY — invented demo paper, not a real study. Shows the outline format; numbers are illustrative.",
+  "audience": "group meeting, 10 minutes",
+  "author": "Example Author",
+  "slides": [
+    {
+      "claim": "Porous carbon anodes for sodium-ion batteries",
+      "evidence": [
+        "Paper title page"
+      ],
+      "kind": "title",
+      "subtitle": [
+        "Example Author — group meeting",
+        "Based on: Example et al., J. Example Mater. 2026 (fictional)"
+      ]
+    },
+    {
+      "bullets": [
+        {
+          "source": "§1, para 1",
+          "text": "Na abundance ~2.3% in crust vs Li ~0.002% — cost driver for grid storage"
+        },
+        {
+          "source": "§1, para 2",
+          "text": "Graphite capacity for Na < 35 mAh/g (intercalation is thermodynamically unfavourable)"
+        },
+        {
+          "source": "§1, para 3",
+          "text": "Hard/porous carbons are the leading anode candidate, but pore structure control is poor"
+        }
+      ],
+      "claim": "Sodium is abundant, but graphite stores almost no sodium",
+      "evidence": [
+        "§1 Introduction"
+      ],
+      "role": "Motivation",
+      "talk_track": "One minute: why sodium, why carbon, what is missing.",
+      "transition": "So we asked whether pore size alone explains capacity."
+    },
+    {
+      "bullets": [
+        {
+          "source": "§1, Fig. 1",
+          "text": "Prior work correlates capacity with BET area, with wide scatter (R² = 0.41)"
+        },
+        {
+          "source": "§2, para 1",
+          "text": "Hypothesis: Na fills micropores (<2 nm); mesopores only aid transport"
+        },
+        {
+          "source": "§2, para 2",
+          "text": "Test: 12 carbons, same precursor, pore size varied by activation time"
+        }
+      ],
+      "claim": "Question: does micropore volume, not surface area, set capacity?",
+      "evidence": [
+        "§1–§2",
+        "Fig. 1"
+      ],
+      "role": "Research question",
+      "talk_track": "State the hypothesis before showing any result."
+    },
+    {
+      "bullets": [
+        {
+          "source": "§3.1",
+          "text": "Phenolic resin carbonised at 1300 °C, CO₂ activation 0–6 h"
+        },
+        {
+          "source": "§3.2",
+          "text": "Pore structure: N₂ sorption + SAXS; chemistry checked by XPS (O < 2 at% in all samples)"
+        },
+        {
+          "source": "§3.3",
+          "text": "Half-cells vs Na metal, 0.01–2.0 V, C/10 formation then rate tests"
+        }
+      ],
+      "claim": "One precursor, one knob: activation time tunes pores only",
+      "evidence": [
+        "§3 Methods",
+        "Table 1"
+      ],
+      "role": "Method",
+      "talk_track": "Emphasise the control: chemistry constant, pores vary.",
+      "uncertainty": "XPS is surface-sensitive; bulk O content not measured (paper §3.2)."
+    },
+    {
+      "bullets": [
+        {
+          "source": "§4.1, Fig. 3",
+          "text": "Best sample PC-4: 342 mAh/g at C/10, micropore volume 0.31 cm³/g"
+        },
+        {
+          "source": "§4.1, Table 2",
+          "text": "BET area peaks at PC-6 (1480 m²/g) but capacity falls to 268 mAh/g"
+        },
+        {
+          "source": "§4.2, Fig. 4",
+          "text": "Plateau capacity (<0.1 V) accounts for 71% of total in PC-4"
+        }
+      ],
+      "claim": "Capacity tracks micropore volume (R² = 0.93), not BET area",
+      "evidence": [
+        "§4.1",
+        "Fig. 3",
+        "Table 2"
+      ],
+      "figure": {
+        "caption": "Fig. 3 — Reversible capacity vs micropore volume for 12 carbons (source: paper §4.1).",
+        "insert": "Insert original Fig. 3 (capacity vs micropore volume scatter). Do not redraw: raw points are not tabulated.",
+        "label": "Fig. 3",
+        "mode": "cite-original",
+        "source": "Paper Fig. 3 (§4.1)"
+      },
+      "role": "Result 1",
+      "talk_track": "Walk the scatter left to right; land on PC-4 vs PC-6."
+    },
+    {
+      "bullets": [
+        {
+          "source": "§4.3, Table 2",
+          "text": "PC-6 keeps 74% at 2C despite lower total capacity — mesopores aid transport"
+        }
+      ],
+      "claim": "Rate capability is set by mesopores, a separate knob",
+      "evidence": [
+        "§4.3",
+        "Table 2"
+      ],
+      "role": "Result 2",
+      "table": {
+        "caption": "Table 2 (excerpt) — capacity at C/10 and 2C. Source: paper Table 2.",
+        "rows": [
+          [
+            "Sample",
+            "Micropore vol. (cm³/g)",
+            "C/10 (mAh/g)",
+            "2C (mAh/g)",
+            "Retention"
+          ],
+          [
+            "PC-2",
+            "0.18",
+            "271",
+            "149",
+            "55%"
+          ],
+          [
+            "PC-4",
+            "0.31",
+            "342",
+            "212",
+            "62%"
+          ],
+          [
+            "PC-6",
+            "0.27",
+            "268",
+            "198",
+            "74%"
+          ]
+        ]
+      },
+      "talk_track": "Two knobs, two jobs: micropores store, mesopores transport."
+    },
+    {
+      "bullets": [
+        {
+          "source": "§4.4, Fig. 5",
+          "text": "SAXS micropore signal drops 38% between 0.1 V and 0.01 V, recovers on charge"
+        },
+        {
+          "source": "§4.4, Fig. 6",
+          "text": "No Na metal signal in ²³Na NMR at full sodiation (no plating)"
+        },
+        {
+          "source": "§5, para 2",
+          "text": "Consistent with pore-filling, not intercalation, for the plateau"
+        }
+      ],
+      "claim": "Operando SAXS shows micropores fill below 0.1 V",
+      "evidence": [
+        "§4.4",
+        "Fig. 5",
+        "Fig. 6"
+      ],
+      "formula": "Q_plateau ≈ ρ_Na · V_micro · F / M_Na",
+      "role": "Mechanism",
+      "talk_track": "Mechanism slide: filling, not intercalation."
+    },
+    {
+      "bullets": [
+        {
+          "source": "§5, para 4",
+          "text": "All data vs Na metal; full-cell energy density not demonstrated"
+        },
+        {
+          "source": "§4.1, Table 2",
+          "text": "First-cycle efficiency 68% for PC-4 — needs pre-sodiation strategy"
+        },
+        {
+          "source": "§5, para 5",
+          "text": "Activation yield and cost at scale not reported"
+        }
+      ],
+      "claim": "Limits: half-cells only, no full-cell or cost data yet",
+      "evidence": [
+        "§5 Discussion"
+      ],
+      "role": "Limitations",
+      "talk_track": "Say the limits before the audience finds them."
+    },
+    {
+      "bullets": [
+        {
+          "source": "§4.1",
+          "text": "342 mAh/g at C/10 (PC-4) with a single-precursor, single-knob synthesis"
+        },
+        {
+          "source": "§6 Conclusions",
+          "text": "Next: full-cell test vs layered-oxide cathode; pre-sodiation route"
+        }
+      ],
+      "claim": "Design rule: maximise micropore volume, then add mesopores for rate",
+      "evidence": [
+        "§6 Conclusions"
+      ],
+      "role": "Conclusion",
+      "talk_track": "Close on the design rule, invite questions on full-cell plan."
+    }
+  ],
+  "title": "Porous Carbon Anodes for Sodium-Ion Batteries (example deck)"
+}

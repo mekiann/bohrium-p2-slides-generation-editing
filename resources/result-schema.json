@@ -1,0 +1,57 @@
+{
+  "_comment": "result.json written to /app/output per case. Keep every field; use null/[] rather than omitting. Never invent scores.",
+  "case_id": "<from /input/case.json>",
+  "status": "complete|partial|failed",
+  "task_summary": "<audience, slide limit, template, starting deck if any>",
+  "deliverables": {
+    "deck": "deck.pptx",
+    "preview_html": "preview.html",
+    "preview_svg": "contact-sheet.svg",
+    "outline": "outline.json",
+    "evidence_map": "evidence-map.json",
+    "verify_report": "verify-report.json",
+    "change_log": "change-log.json (edit/adapt cases)",
+    "change_list_md": "change-list.md"
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "role": "<narrative role>",
+      "claim": "<title claim>",
+      "evidence": [
+        "§x",
+        "Fig. n"
+      ],
+      "figures": [
+        {
+          "label": "Fig. n",
+          "mode": "cite-original|redraw-from-data",
+          "source": "<...>"
+        }
+      ],
+      "uncertainty": "<or null>"
+    }
+  ],
+  "sources": [
+    "<paper/material files actually read>"
+  ],
+  "verification": {
+    "verdict": "PASS|FAIL",
+    "issues": [],
+    "warnings": []
+  },
+  "changes": [
+    {
+      "step": 1,
+      "op": "set_title",
+      "slide": 5,
+      "reason": "<why>"
+    }
+  ],
+  "uncertainty": [
+    "<missing figure, unreadable table, ...>"
+  ],
+  "limitations": [
+    "<what was not done and why>"
+  ]
+}

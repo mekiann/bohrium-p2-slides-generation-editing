@@ -1,0 +1,86 @@
+{
+  "deck": "/tmp/deckkit-test/sample-v2.pptx",
+  "slides": 10,
+  "slide_size_in": [
+    13.333,
+    7.5
+  ],
+  "fonts_used": [
+    "Calibri"
+  ],
+  "title_sizes_pt": [
+    30.0,
+    40.0
+  ],
+  "issues": [],
+  "warnings": [
+    "slide 10: text tight in 'claim-title' (est. 0.99x)",
+    "slide 3: text tight in 'claim-title' (est. 0.99x)",
+    "slide 5: text tight in 'claim-title' (est. 0.99x)"
+  ],
+  "verdict": "PASS",
+  "per_slide": [
+    {
+      "slide": 1,
+      "title": "Porous carbon anodes for sodium-ion batteries",
+      "shapes": 5,
+      "notes_chars": 87
+    },
+    {
+      "slide": 2,
+      "title": "Sodium is abundant, but graphite stores almost no sodium",
+      "shapes": 6,
+      "notes_chars": 560
+    },
+    {
+      "slide": 3,
+      "title": "Question: does micropore volume, not surface area, set capacity?",
+      "shapes": 6,
+      "notes_chars": 470
+    },
+    {
+      "slide": 4,
+      "title": "One precursor, one knob: activation time tunes pores only",
+      "shapes": 6,
+      "notes_chars": 526
+    },
+    {
+      "slide": 5,
+      "title": "Capacity tracks micropore volume (R² = 0.93) — BET area does not",
+      "shapes": 8,
+      "notes_chars": 452
+    },
+    {
+      "slide": 6,
+      "title": "Rate capability is set by mesopores, a separate knob",
+      "shapes": 8,
+      "notes_chars": 286,
+      "table_rows": 5,
+      "table_cols": 5
+    },
+    {
+      "slide": 7,
+      "title": "Operando SAXS shows micropores fill below 0.1 V",
+      "shapes": 7,
+      "notes_chars": 441
+    },
+    {
+      "slide": 8,
+      "title": "Backup: pore-size distributions for all 12 carbons",
+      "shapes": 6,
+      "notes_chars": 316
+    },
+    {
+      "slide": 9,
+      "title": "Limits: half-cells only, no full-cell or cost data yet",
+      "shapes": 6,
+      "notes_chars": 419
+    },
+    {
+      "slide": 10,
+      "title": "Design rule: maximise micropore volume, then add mesopores for rate",
+      "shapes": 6,
+      "notes_chars": 449
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "_comment": "Scoped edit ops, applied in order, 1-based slide numbers against the deck state when the op runs. Always give a reason — it lands in the change log. Ambiguous replace_text is refused unless allow_multiple=true.",
+  "operations": [
+    {
+      "op": "set_title",
+      "slide": 5,
+      "text": "<new claim>",
+      "reason": "<why>"
+    },
+    {
+      "op": "set_bullets",
+      "slide": 5,
+      "bullets": [
+        {
+          "text": "<...>",
+          "source": "§x"
+        }
+      ],
+      "reason": "<why>"
+    },
+    {
+      "op": "replace_text",
+      "slide": 6,
+      "old": "<exact old>",
+      "new": "<exact new>",
+      "reason": "<why>"
+    },
+    {
+      "op": "add_slide",
+      "after": 7,
+      "spec": {
+        "role": "Backup",
+        "claim": "<...>",
+        "bullets": [],
+        "evidence": [
+          "§x"
+        ]
+      },
+      "reason": "<why>"
+    },
+    {
+      "op": "delete_slide",
+      "slide": 9,
+      "reason": "<why>"
+    },
+    {
+      "op": "move_slide",
+      "from": 9,
+      "to": 7,
+      "reason": "<why>"
+    },
+    {
+      "op": "set_table",
+      "slide": 6,
+      "table": {
+        "caption": "<...>",
+        "rows": [
+          [
+            "<h>"
+          ],
+          [
+            "<v>"
+          ]
+        ]
+      },
+      "reason": "<why>"
+    },
+    {
+      "op": "add_figure",
+      "slide": 4,
+      "figure": {
+        "label": "Fig. n",
+        "mode": "cite-original",
+        "insert": "<...>",
+        "source": "<...>",
+        "caption": "<...>"
+      },
+      "reason": "<why>"
+    },
+    {
+      "op": "set_evidence",
+      "slide": 5,
+      "evidence": [
+        "§x",
+        "Fig. n"
+      ],
+      "reason": "<why>"
+    },
+    {
+      "op": "set_notes",
+      "slide": 10,
+      "append": "<extra speaker note>",
+      "reason": "<why>"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "_comment": "Outline = the contract between reading the paper and building slides. One claim per slide; every number carries its source. Delete _comment keys before use (they are ignored).",
+  "title": "<deck title>",
+  "author": "<presenter>",
+  "audience": "<who, how long, slide limit>",
+  "theme": {
+    "font": "Calibri",
+    "font_cjk": "Microsoft YaHei",
+    "accent": "0F4C81",
+    "title_pt": 30,
+    "body_pt": 20
+  },
+  "slides": [
+    {
+      "kind": "title",
+      "claim": "<paper title>",
+      "subtitle": [
+        "<presenter, venue>",
+        "Based on: <citation>"
+      ],
+      "evidence": [
+        "Paper title page"
+      ]
+    },
+    {
+      "role": "Motivation|Question|Method|Result|Mechanism|Limitations|Conclusion|Backup",
+      "claim": "<ONE claim sentence — this becomes the slide title>",
+      "bullets": [
+        {
+          "text": "<evidence statement, numbers copied exactly>",
+          "source": "§x.y / Fig. n / Table n"
+        }
+      ],
+      "figure": {
+        "label": "Fig. n",
+        "mode": "cite-original|redraw-from-data",
+        "insert": "<what exactly goes here>",
+        "source": "Paper Fig. n (§x)",
+        "caption": "<caption with units and source>",
+        "image_path": "<optional, only if really redrawn/extracted>"
+      },
+      "table": {
+        "caption": "<caption + source>",
+        "rows": [
+          [
+            "<header>",
+            "<header>"
+          ],
+          [
+            "<cell>",
+            "<cell>"
+          ]
+        ]
+      },
+      "formula": "<optional, symbols as in paper>",
+      "evidence": [
+        "§x.y",
+        "Fig. n"
+      ],
+      "talk_track": "<what to say, ~30-60s>",
+      "transition": "<bridge to next slide>",
+      "uncertainty": "<what the paper does not show, if relevant>"
+    }
+  ]
+}

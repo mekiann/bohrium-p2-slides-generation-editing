@@ -1,0 +1,624 @@
+{
+  "deck": "/tmp/deckkit-test/sample-v2.pptx",
+  "slides": 10,
+  "per_slide": [
+    {
+      "slide": 1,
+      "title": "Porous carbon anodes for sodium-ion batteries",
+      "hash": "94edcead7e77b83f",
+      "shapes": [
+        {
+          "name": "Rectangle 1",
+          "x_in": 0.0,
+          "y_in": 0.0,
+          "w_in": 13.33,
+          "h_in": 7.5
+        },
+        {
+          "name": "claim-title",
+          "x_in": 0.6,
+          "y_in": 2.2,
+          "w_in": 12.13,
+          "h_in": 1.8,
+          "text": "Porous carbon anodes for sodium-ion batteries"
+        },
+        {
+          "name": "subtitle",
+          "x_in": 0.6,
+          "y_in": 4.1,
+          "w_in": 12.13,
+          "h_in": 1.0,
+          "text": "Example Author — group meeting\nBased on: Example et al., J. Example Mater. 2026 (fictional)"
+        },
+        {
+          "name": "evidence-footer",
+          "x_in": 0.6,
+          "y_in": 6.98,
+          "w_in": 10.93,
+          "h_in": 0.4,
+          "text": "Evidence: Paper title page"
+        },
+        {
+          "name": "slide-number",
+          "x_in": 11.73,
+          "y_in": 6.98,
+          "w_in": 1.0,
+          "h_in": 0.4,
+          "text": "1 / 9"
+        }
+      ],
+      "notes": "Claim: Porous carbon anodes for sodium-ion batteries\nEvidence mapping: Paper title page"
+    },
+    {
+      "slide": 2,
+      "title": "Sodium is abundant, but graphite stores almost no sodium",
+      "hash": "db3a0c61331eff61",
+      "shapes": [
+        {
+          "name": "accent-band",
+          "x_in": 0.0,
+          "y_in": 0.0,
+          "w_in": 13.33,
+          "h_in": 0.14
+        },
+        {
+          "name": "claim-title",
+          "x_in": 0.6,
+          "y_in": 0.3,
+          "w_in": 12.13,
+          "h_in": 1.12,
+          "text": "Sodium is abundant, but graphite stores almost no sodium"
+        },
+        {
+          "name": "role-line",
+          "x_in": 0.6,
+          "y_in": 1.32,
+          "w_in": 12.13,
+          "h_in": 0.34,
+          "text": "Motivation"
+        },
+        {
+          "name": "evidence-footer",
+          "x_in": 0.6,
+          "y_in": 6.98,
+          "w_in": 10.93,
+          "h_in": 0.4,
+          "text": "Evidence: §1 Introduction"
+        },
+        {
+          "name": "slide-number",
+          "x_in": 11.73,
+          "y_in": 6.98,
+          "w_in": 1.0,
+          "h_in": 0.4,
+          "text": "2 / 9"
+        },
+        {
+          "name": "bullets",
+          "x_in": 0.6,
+          "y_in": 1.78,
+          "w_in": 12.13,
+          "h_in": 5.0,
+          "text": "•  Na abundance ~2.3% in crust vs Li ~0.002% — cost driver for grid storage  [§1, para 1]\n•  Graphite capacity for Na < 35 mAh/g (intercalation is thermodynamically unfavourable)  [§1, para 2]\n•  Hard/porous carbons are the leading anode candidate, but pore structure control is poor  [§1, para 3]"
+        }
+      ],
+      "notes": "Claim: Sodium is abundant, but graphite stores almost no sodium\nNarrative role: Motivation\nTalk track: One minute: why sodium, why carbon, what is missing.\nEvidence mapping: §1 Introduction\n  - “Na abundance ~2.3% in crust vs Li ~0.002% — cost driver for grid storage” ← §1, para 1\n  - “Graphite capacity for Na < 35 mAh/g (intercalation is thermodynamically unfavourable)” ← §1, para 2\n  - “Hard/porous carbons are the leading anode candidate, but pore structure control is poor” ← §1, para 3\nTransition: So we asked whether pore size alone explains capacity."
+    },
+    {
+      "slide": 3,
+      "title": "Question: does micropore volume, not surface area, set capacity?",
+      "hash": "450fc2fcfc7de63c",
+      "shapes": [
+        {
+          "name": "accent-band",
+          "x_in": 0.0,
+          "y_in": 0.0,
+          "w_in": 13.33,
+          "h_in": 0.14
+        },
+        {
+          "name": "claim-title",
+          "x_in": 0.6,
+          "y_in": 0.3,
+          "w_in": 12.13,
+          "h_in": 1.12,
+          "text": "Question: does micropore volume, not surface area, set capacity?"
+        },
+        {
+          "name": "role-line",
+          "x_in": 0.6,
+          "y_in": 1.32,
+          "w_in": 12.13,
+          "h_in": 0.34,
+          "text": "Research question"
+        },
+        {
+          "name": "evidence-footer",
+          "x_in": 0.6,
+          "y_in": 6.98,
+          "w_in": 10.93,
+          "h_in": 0.4,
+          "text": "Evidence: §1–§2; Fig. 1"
+        },
+        {
+          "name": "slide-number",
+          "x_in": 11.73,
+          "y_in": 6.98,
+          "w_in": 1.0,
+          "h_in": 0.4,
+          "text": "3 / 9"
+        },
+        {
+          "name": "bullets",
+          "x_in": 0.6,
+          "y_in": 1.78,
+          "w_in": 12.13,
+          "h_in": 5.0,
+          "text": "•  Prior work correlates capacity with BET area, with wide scatter (R² = 0.41)  [§1, Fig. 1]\n•  Hypothesis: Na fills micropores (<2 nm); mesopores only aid transport  [§2, para 1]\n•  Test: 12 carbons, same precursor, pore size varied by activation time  [§2, para 2]"
+        }
+      ],
+      "notes": "Claim: Question: does micropore volume, not surface area, set capacity?\nNarrative role: Research question\nTalk track: State the hypothesis before showing any result.\nEvidence mapping: §1–§2; Fig. 1\n  - “Prior work correlates capacity with BET area, with wide scatter (R² = 0.41)” ← §1, Fig. 1\n  - “Hypothesis: Na fills micropores (<2 nm); mesopores only aid transport” ← §2, para 1\n  - “Test: 12 carbons, same precursor, pore size varied by activation time” ← §2, para 2"
+    },
+    {
+      "slide": 4,
+      "title": "One precursor, one knob: activation time tunes pores only",
+      "hash": "e67200d394ae0b3a",
+      "shapes": [
+        {
+          "name": "accent-band",
+          "x_in": 0.0,
+          "y_in": 0.0,
+          "w_in": 13.33,
+          "h_in": 0.14
+        },
+        {
+          "name": "claim-title",
+          "x_in": 0.6,
+          "y_in": 0.3,
+          "w_in": 12.13,
+          "h_in": 1.12,
+          "text": "One precursor, one knob: activation time tunes pores only"
+        },
+        {
+          "name": "role-line",
+          "x_in": 0.6,
+          "y_in": 1.32,
+          "w_in": 12.13,
+          "h_in": 0.34,
+          "text": "Method"
+        },
+        {
+          "name": "evidence-footer",
+          "x_in": 0.6,
+          "y_in": 6.98,
+          "w_in": 10.93,
+          "h_in": 0.4,
+          "text": "Evidence: §3 Methods; Table 1"
+        },
+        {
+          "name": "slide-number",
+          "x_in": 11.73,
+          "y_in": 6.98,
+          "w_in": 1.0,
+          "h_in": 0.4,
+          "text": "4 / 9"
+        },
+        {
+          "name": "bullets",
+          "x_in": 0.6,
+          "y_in": 1.78,
+          "w_in": 12.13,
+          "h_in": 5.0,
+          "text": "•  Phenolic resin carbonised at 1300 °C, CO₂ activation 0–6 h  [§3.1]\n•  Pore structure: N₂ sorption + SAXS; chemistry checked by XPS (O < 2 at% in all samples)  [§3.2]\n•  Half-cells vs Na metal, 0.01–2.0 V, C/10 formation then rate tests  [§3.3]"
+        }
+      ],
+      "notes": "Claim: One precursor, one knob: activation time tunes pores only\nNarrative role: Method\nTalk track: Emphasise the control: chemistry constant, pores vary.\nEvidence mapping: §3 Methods; Table 1\n  - “Phenolic resin carbonised at 1300 °C, CO₂ activation 0–6 h” ← §3.1\n  - “Pore structure: N₂ sorption + SAXS; chemistry checked by XPS (O < 2 at% in all samples)” ← §3.2\n  - “Half-cells vs Na metal, 0.01–2.0 V, C/10 formation then rate tests” ← §3.3\nUncertainty: XPS is surface-sensitive; bulk O content not measured (paper §3.2)."
+    },
+    {
+      "slide": 5,
+      "title": "Capacity tracks micropore volume (R² = 0.93) — BET area does not",
+      "hash": "f3af5d2f236bc421",
+      "shapes": [
+        {
+          "name": "accent-band",
+          "x_in": 0.0,
+          "y_in": 0.0,
+          "w_in": 13.33,
+          "h_in": 0.14
+        },
+        {
+          "name": "claim-title",
+          "x_in": 0.6,
+          "y_in": 0.3,
+          "w_in": 12.13,
+          "h_in": 1.12,
+          "text": "Capacity tracks micropore volume (R² = 0.93) — BET area does not"
+        },
+        {
+          "name": "role-line",
+          "x_in": 0.6,
+          "y_in": 1.32,
+          "w_in": 12.13,
+          "h_in": 0.34,
+          "text": "Result 1"
+        },
+        {
+          "name": "evidence-footer",
+          "x_in": 0.6,
+          "y_in": 6.98,
+          "w_in": 10.93,
+          "h_in": 0.4,
+          "text": "Evidence: §4.1; Fig. 3; Table 2; Erratum 2026-03"
+        },
+        {
+          "name": "slide-number",
+          "x_in": 11.73,
+          "y_in": 6.98,
+          "w_in": 1.0,
+          "h_in": 0.4,
+          "text": "5 / 9"
+        },
+        {
+          "name": "bullets",
+          "x_in": 0.6,
+          "y_in": 1.78,
+          "w_in": 5.6,
+          "h_in": 5.0,
+          "text": "•  Best sample PC-4: 342 mAh/g at C/10, micropore volume 0.31 cm³/g  [§4.1, Fig. 3]\n•  BET area peaks at PC-6 (1480 m²/g) but capacity falls to 268 mAh/g  [§4.1, Table 2]\n•  Plateau capacity (<0.1 V) accounts for 71% of total in PC-4  [§4.2, Fig. 4]"
+        },
+        {
+          "name": "figure-placeholder",
+          "x_in": 6.55,
+          "y_in": 1.78,
+          "w_in": 6.18,
+          "h_in": 4.25,
+          "text": "[Figure placeholder — cite-original]\nFig. 3\nInsert original Fig. 3 (capacity vs micropore volume scatter). Do not redraw: raw points are not tabulated.\nSource: Paper Fig. 3 (§4.1)"
+        },
+        {
+          "name": "figure-caption",
+          "x_in": 6.55,
+          "y_in": 6.1,
+          "w_in": 6.18,
+          "h_in": 0.62,
+          "text": "Fig. 3 — Reversible capacity vs micropore volume for 12 carbons (source: paper §4.1)."
+        }
+      ],
+      "notes": "Claim: Capacity tracks micropore volume (R² = 0.93), not BET area\nNarrative role: Result 1\nTalk track: Walk the scatter left to right; land on PC-4 vs PC-6.\nEvidence mapping: §4.1; Fig. 3; Table 2\n  - “Best sample PC-4: 342 mAh/g at C/10, micropore volume 0.31 cm³/g” ← §4.1, Fig. 3\n  - “BET area peaks at PC-6 (1480 m²/g) but capacity falls to 268 mAh/g” ← §4.1, Table 2\n  - “Plateau capacity (<0.1 V) accounts for 71% of total in PC-4” ← §4.2, Fig. 4"
+    },
+    {
+      "slide": 6,
+      "title": "Rate capability is set by mesopores, a separate knob",
+      "hash": "cf5b8ca5114f2737",
+      "shapes": [
+        {
+          "name": "accent-band",
+          "x_in": 0.0,
+          "y_in": 0.0,
+          "w_in": 13.33,
+          "h_in": 0.14
+        },
+        {
+          "name": "claim-title",
+          "x_in": 0.6,
+          "y_in": 0.3,
+          "w_in": 12.13,
+          "h_in": 1.12,
+          "text": "Rate capability is set by mesopores, a separate knob"
+        },
+        {
+          "name": "role-line",
+          "x_in": 0.6,
+          "y_in": 1.32,
+          "w_in": 12.13,
+          "h_in": 0.34,
+          "text": "Result 2"
+        },
+        {
+          "name": "evidence-footer",
+          "x_in": 0.6,
+          "y_in": 6.98,
+          "w_in": 10.93,
+          "h_in": 0.4,
+          "text": "Evidence: §4.3; Table 2"
+        },
+        {
+          "name": "slide-number",
+          "x_in": 11.73,
+          "y_in": 6.98,
+          "w_in": 1.0,
+          "h_in": 0.4,
+          "text": "6 / 9"
+        },
+        {
+          "name": "bullets",
+          "x_in": 0.6,
+          "y_in": 4.01,
+          "w_in": 12.13,
+          "h_in": 2.77,
+          "text": "•  PC-6 keeps 74% at 2C (highest of the series) despite lower total capacity — mesopores aid transport  [§4.3, Table 2]"
+        },
+        {
+          "name": "data-table",
+          "x_in": 0.6,
+          "y_in": 1.78,
+          "w_in": 12.13,
+          "h_in": 2.1,
+          "table": [
+            [
+              "Sample",
+              "Micropore vol. (cm³/g)",
+              "C/10 (mAh/g)",
+              "2C (mAh/g)",
+              "Retention"
+            ],
+            [
+              "PC-2",
+              "0.18",
+              "271",
+              "149",
+              "55%"
+            ],
+            [
+              "PC-4",
+              "0.31",
+              "342",
+              "212",
+              "62%"
+            ],
+            [
+              "PC-6",
+              "0.27",
+              "268",
+              "198",
+              "74%"
+            ],
+            [
+              "PC-4R (repeat)",
+              "0.30",
+              "338",
+              "207",
+              "61%"
+            ]
+          ]
+        },
+        {
+          "name": "table-caption",
+          "x_in": 0.6,
+          "y_in": 3.96,
+          "w_in": 12.13,
+          "h_in": 0.4,
+          "text": "Table 2 (excerpt, updated) — capacity at C/10 and 2C. Source: paper Table 2 + erratum."
+        }
+      ],
+      "notes": "Claim: Rate capability is set by mesopores, a separate knob\nNarrative role: Result 2\nTalk track: Two knobs, two jobs: micropores store, mesopores transport.\nEvidence mapping: §4.3; Table 2\n  - “PC-6 keeps 74% at 2C despite lower total capacity — mesopores aid transport” ← §4.3, Table 2"
+    },
+    {
+      "slide": 7,
+      "title": "Operando SAXS shows micropores fill below 0.1 V",
+      "hash": "52c8784b2b9d774a",
+      "shapes": [
+        {
+          "name": "accent-band",
+          "x_in": 0.0,
+          "y_in": 0.0,
+          "w_in": 13.33,
+          "h_in": 0.14
+        },
+        {
+          "name": "claim-title",
+          "x_in": 0.6,
+          "y_in": 0.3,
+          "w_in": 12.13,
+          "h_in": 1.12,
+          "text": "Operando SAXS shows micropores fill below 0.1 V"
+        },
+        {
+          "name": "role-line",
+          "x_in": 0.6,
+          "y_in": 1.32,
+          "w_in": 12.13,
+          "h_in": 0.34,
+          "text": "Mechanism"
+        },
+        {
+          "name": "evidence-footer",
+          "x_in": 0.6,
+          "y_in": 6.98,
+          "w_in": 10.93,
+          "h_in": 0.4,
+          "text": "Evidence: §4.4; Fig. 5; Fig. 6"
+        },
+        {
+          "name": "slide-number",
+          "x_in": 11.73,
+          "y_in": 6.98,
+          "w_in": 1.0,
+          "h_in": 0.4,
+          "text": "7 / 9"
+        },
+        {
+          "name": "bullets",
+          "x_in": 0.6,
+          "y_in": 1.78,
+          "w_in": 12.13,
+          "h_in": 5.0,
+          "text": "•  SAXS micropore signal drops 38% between 0.1 V and 0.01 V, recovers on charge  [§4.4, Fig. 5]\n•  No Na metal signal in ²³Na NMR at full sodiation (no plating)  [§4.4, Fig. 6]\n•  Consistent with pore-filling, not intercalation, for the plateau  [§5, para 2]"
+        },
+        {
+          "name": "formula",
+          "x_in": 0.6,
+          "y_in": 6.15,
+          "w_in": 12.13,
+          "h_in": 0.55,
+          "text": "Q_plateau ≈ ρ_Na · V_micro · F / M_Na"
+        }
+      ],
+      "notes": "Claim: Operando SAXS shows micropores fill below 0.1 V\nNarrative role: Mechanism\nTalk track: Mechanism slide: filling, not intercalation.\nEvidence mapping: §4.4; Fig. 5; Fig. 6\n  - “SAXS micropore signal drops 38% between 0.1 V and 0.01 V, recovers on charge” ← §4.4, Fig. 5\n  - “No Na metal signal in ²³Na NMR at full sodiation (no plating)” ← §4.4, Fig. 6\n  - “Consistent with pore-filling, not intercalation, for the plateau” ← §5, para 2"
+    },
+    {
+      "slide": 8,
+      "title": "Backup: pore-size distributions for all 12 carbons",
+      "hash": "ae92c27473a0a850",
+      "shapes": [
+        {
+          "name": "accent-band",
+          "x_in": 0.0,
+          "y_in": 0.0,
+          "w_in": 13.33,
+          "h_in": 0.14
+        },
+        {
+          "name": "claim-title",
+          "x_in": 0.6,
+          "y_in": 0.3,
+          "w_in": 12.13,
+          "h_in": 1.12,
+          "text": "Backup: pore-size distributions for all 12 carbons"
+        },
+        {
+          "name": "role-line",
+          "x_in": 0.6,
+          "y_in": 1.32,
+          "w_in": 12.13,
+          "h_in": 0.34,
+          "text": "Backup"
+        },
+        {
+          "name": "evidence-footer",
+          "x_in": 0.6,
+          "y_in": 6.98,
+          "w_in": 10.93,
+          "h_in": 0.4,
+          "text": "Evidence: §3.2; Fig. S2"
+        },
+        {
+          "name": "slide-number",
+          "x_in": 11.73,
+          "y_in": 6.98,
+          "w_in": 1.0,
+          "h_in": 0.4,
+          "text": "8 / 10"
+        },
+        {
+          "name": "bullets",
+          "x_in": 0.6,
+          "y_in": 1.78,
+          "w_in": 12.13,
+          "h_in": 5.0,
+          "text": "•  NLDFT distributions from N₂ sorption; micropore peak 0.8–1.2 nm  [§3.2, Fig. S2]\n•  Kept as backup for questions; not in the 10-minute flow  [—]"
+        }
+      ],
+      "notes": "Claim: Backup: pore-size distributions for all 12 carbons\nNarrative role: Backup\nTalk track: Only if asked about distribution width.\nEvidence mapping: §3.2; Fig. S2\n  - “NLDFT distributions from N₂ sorption; micropore peak 0.8–1.2 nm” ← §3.2, Fig. S2\n  - “Kept as backup for questions; not in the 10-minute flow” ← —"
+    },
+    {
+      "slide": 9,
+      "title": "Limits: half-cells only, no full-cell or cost data yet",
+      "hash": "935f63dc18c96a60",
+      "shapes": [
+        {
+          "name": "accent-band",
+          "x_in": 0.0,
+          "y_in": 0.0,
+          "w_in": 13.33,
+          "h_in": 0.14
+        },
+        {
+          "name": "claim-title",
+          "x_in": 0.6,
+          "y_in": 0.3,
+          "w_in": 12.13,
+          "h_in": 1.12,
+          "text": "Limits: half-cells only, no full-cell or cost data yet"
+        },
+        {
+          "name": "role-line",
+          "x_in": 0.6,
+          "y_in": 1.32,
+          "w_in": 12.13,
+          "h_in": 0.34,
+          "text": "Limitations"
+        },
+        {
+          "name": "evidence-footer",
+          "x_in": 0.6,
+          "y_in": 6.98,
+          "w_in": 10.93,
+          "h_in": 0.4,
+          "text": "Evidence: §5 Discussion"
+        },
+        {
+          "name": "slide-number",
+          "x_in": 11.73,
+          "y_in": 6.98,
+          "w_in": 1.0,
+          "h_in": 0.4,
+          "text": "8 / 9"
+        },
+        {
+          "name": "bullets",
+          "x_in": 0.6,
+          "y_in": 1.78,
+          "w_in": 12.13,
+          "h_in": 5.0,
+          "text": "•  All data vs Na metal; full-cell energy density not demonstrated  [§5, para 4]\n•  First-cycle efficiency 68% for PC-4 — needs pre-sodiation strategy  [§4.1, Table 2]\n•  Activation yield and cost at scale not reported  [§5, para 5]"
+        }
+      ],
+      "notes": "Claim: Limits: half-cells only, no full-cell or cost data yet\nNarrative role: Limitations\nTalk track: Say the limits before the audience finds them.\nEvidence mapping: §5 Discussion\n  - “All data vs Na metal; full-cell energy density not demonstrated” ← §5, para 4\n  - “First-cycle efficiency 68% for PC-4 — needs pre-sodiation strategy” ← §4.1, Table 2\n  - “Activation yield and cost at scale not reported” ← §5, para 5"
+    },
+    {
+      "slide": 10,
+      "title": "Design rule: maximise micropore volume, then add mesopores for rate",
+      "hash": "83f7fbe06dc69f58",
+      "shapes": [
+        {
+          "name": "accent-band",
+          "x_in": 0.0,
+          "y_in": 0.0,
+          "w_in": 13.33,
+          "h_in": 0.14
+        },
+        {
+          "name": "claim-title",
+          "x_in": 0.6,
+          "y_in": 0.3,
+          "w_in": 12.13,
+          "h_in": 1.12,
+          "text": "Design rule: maximise micropore volume, then add mesopores for rate"
+        },
+        {
+          "name": "role-line",
+          "x_in": 0.6,
+          "y_in": 1.32,
+          "w_in": 12.13,
+          "h_in": 0.34,
+          "text": "Conclusion"
+        },
+        {
+          "name": "evidence-footer",
+          "x_in": 0.6,
+          "y_in": 6.98,
+          "w_in": 10.93,
+          "h_in": 0.4,
+          "text": "Evidence: §6 Conclusions"
+        },
+        {
+          "name": "slide-number",
+          "x_in": 11.73,
+          "y_in": 6.98,
+          "w_in": 1.0,
+          "h_in": 0.4,
+          "text": "9 / 9"
+        },
+        {
+          "name": "bullets",
+          "x_in": 0.6,
+          "y_in": 1.78,
+          "w_in": 12.13,
+          "h_in": 5.0,
+          "text": "•  342 mAh/g at C/10 (PC-4) with a single-precursor, single-knob synthesis  [§4.1]\n•  Next: full-cell test vs layered-oxide cathode; pre-sodiation route  [§6 Conclusions]"
+        }
+      ],
+      "notes": "Claim: Design rule: maximise micropore volume, then add mesopores for rate\nNarrative role: Conclusion\nTalk track: Close on the design rule, invite questions on full-cell plan.\nEvidence mapping: §6 Conclusions\n  - “342 mAh/g at C/10 (PC-4) with a single-precursor, single-knob synthesis” ← §4.1\n  - “Next: full-cell test vs layered-oxide cathode; pre-sodiation route” ← §6 Conclusions\nRehearsal note: slow down on the design rule; it is the takeaway."
+    }
+  ]
+}
