@@ -1,7 +1,7 @@
 # Deck change list
 
-- Old: `/tmp/deckkit-test/sample-v1.pptx` (9 slides)
-- New: `/tmp/deckkit-test/sample-v2.pptx` (10 slides)
+- Old: `/tmp/deckkit-ad2gvwuh/sample-v1.pptx` (9 slides)
+- New: `/tmp/deckkit-ad2gvwuh/sample-v2.pptx` (10 slides)
 
 ## Slide 5 modified — Capacity tracks micropore volume (R² = 0.93) — BET area does not
 - removed: Capacity tracks micropore volume (R² = 0.93), not BET area
