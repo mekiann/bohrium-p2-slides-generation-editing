@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.1 — 2026-12-12
+
+- New `scripts/render_preview.py`: real LibreOffice PDF + per-slide PNG
+  render (exit 2 `RENDER_UNAVAILABLE` without a renderer); SKILL Step 5
+  now requires inspecting the PNGs, not only the HTML/SVG preview.
+- `output_contract` fields from case.json must appear in result.json
+  verbatim (SKILL Step 0/6, result-schema comment).
+- PDF reading route documented (pdftotext/pypdf, no-text-layer path).
+- Added MIT `LICENSE`.
+
 ## 1.0 — 2026-12-11
 
 Initial release for Bohrium 北化分站赛第二期 ppt-6ad93034
