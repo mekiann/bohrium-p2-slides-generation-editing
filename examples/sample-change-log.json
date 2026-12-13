@@ -1,6 +1,6 @@
 {
-  "in": "/tmp/deckkit-test/sample-v1.pptx",
-  "out": "/tmp/deckkit-test/sample-v2.pptx",
+  "in": "/tmp/deckkit-ad2gvwuh/sample-v1.pptx",
+  "out": "/tmp/deckkit-ad2gvwuh/sample-v2.pptx",
   "operations": [
     {
       "step": 1,
