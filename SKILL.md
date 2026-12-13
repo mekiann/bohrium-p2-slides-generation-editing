@@ -5,7 +5,7 @@ description: Generate and edit academic presentation decks from a paper or resea
 
 # Academic Slides — generation & editing with evidence mapping
 
-**Version 1.0** (2026-12-11). The failure modes this skill exists to prevent:
+**Version 1.0.1** (2026-12-12). The failure modes this skill exists to prevent:
 paper paragraphs pasted into text boxes; numbers copied wrong or rounded
 from memory; placeholder curves invented where a figure should be cited;
 template masters overwritten; an edit to one slide silently breaking the
@@ -34,17 +34,19 @@ Work in `/app/work/`, deliver in `/app/output/`:
 | `evidence-map.json` | Per slide: role, claim, evidence locations, figure modes/sources, uncertainty. |
 | `verify-report.json` | `scripts/verify_deck.py` output: bounds, overflow estimate, titles, notes, evidence footers, font floor, table fidelity; verdict PASS/FAIL. |
 | `change-log.json` + `change-list.md` | Edit/adapt cases: every op with slide, before/after, reason; slide-level diff vs the previous version. |
-| `result.json` | Structured result per `resources/result-schema.json`: case_id, status, deliverables, per-slide evidence, verification, changes, uncertainty, limitations. |
+| `render/deck.pdf` + `render/slide-*.png` | Real rendered preview (`scripts/render_preview.py`, LibreOffice) for page-by-page inspection; exit 2 = no renderer, recorded as a limitation. |
+| `result.json` | Structured result per `resources/result-schema.json`: case_id, status, deliverables, per-slide evidence, verification, changes, uncertainty, limitations, plus every `output_contract` field from case.json verbatim. |
 
-If the runtime can render real PDF/PNG previews (e.g. LibreOffice headless),
-add them too — but never claim a render you did not produce.
+The rendered PDF/PNG preview is part of the deliverable (Step 5) —
+but never claim a render you did not produce.
 
 ## Workflow
 
 ### Step 0 — Discover the input (never assume)
 
 1. Read `/input/case.json` and `task.md`. Record `case_id` (`case_id`, else
-   `id`, else file stem) — never guess it.
+   `id`, else file stem) — never guess it. Note every `output_contract`
+   field: each must appear in `result.json` verbatim (Step 6).
 2. Inventory the actual material: paper PDF/text, data files, template
    `.pptx`, starting deck. Read the real files; a filename or label is not
    evidence of content. Note constraints verbatim: audience, minutes,
@@ -57,6 +59,12 @@ add them too — but never claim a render you did not produce.
    partial result and say so — do not fabricate a deck.
 
 ### Step 1 — Read for the argument, not the abstract
+
+For a PDF paper, extract the real text first (`pdftotext -layout
+paper.pdf /app/work/source.txt` if poppler is present; else pypdf/
+PyMuPDF if importable). No text layer (scanned/encrypted) → OCR if
+available, otherwise status `partial` naming the unreadable material;
+never reconstruct numbers from labels or memory.
 
 Extract: research question, method in one breath, each result with its
 exact numbers and locations (§/Fig./Table), mechanism claims, and the
@@ -130,6 +138,7 @@ python3 scripts/verify_deck.py /app/output/deck.pptx --outline outline.json \
     --out /app/output/verify-report.json
 python3 scripts/preview.py /app/output/deck.pptx /app/output/preview.html \
     /app/output/contact-sheet.svg
+python3 scripts/render_preview.py /app/output/deck.pptx /app/output/render
 ```
 
 Checks: shapes within slide bounds; per-shape text-overflow estimate
@@ -140,11 +149,18 @@ sizes inventory; table cells identical to the outline. Fix every issue
 (tight text, missing evidence) are either fixed or carried into
 `result.json` uncertainty — never silently dropped. Then read
 `preview.html` yourself, slide by slide, against the source index from
-Step 1: this is the check that catches a wrong digit.
+Step 1: this is the check that catches a wrong digit. Inspect every
+rendered PNG in `/app/output/render/` too (overflow, overlap,
+placeholder labels, template intact) — the HTML/SVG preview is a
+text/geometry view, not a render. `render_preview.py` exit 2
+(`RENDER_UNAVAILABLE`, no LibreOffice) goes into `result.json`
+limitations; do not claim a render check that did not run.
 
 ### Step 6 — result.json and honesty
 
-Assemble per `resources/result-schema.json`: case_id, status
+Assemble per `resources/result-schema.json`, including every
+`output_contract` field from case.json verbatim (fill values with the
+real deliverables; never drop or rename a contract field): case_id, status
 (`complete`/`partial`/`failed`), task summary with the case's constraints,
 deliverable filenames, per-slide role/claim/evidence/figure modes,
 sources actually read, verification verdict with issues/warnings, change
@@ -185,8 +201,9 @@ finishing. Do not invent benchmark scores or comparison results.
 
 - `scripts/deckkit.py` — library: build / edit / verify / diff / preview.
 - `scripts/build_deck.py`, `edit_deck.py`, `verify_deck.py`, `preview.py`,
-  `diff_deck.py` — CLIs (see `--help` via argparse; edit refuses ambiguity
-  with exit 2, verify exits 1 on FAIL).
+  `diff_deck.py`, `render_preview.py` — CLIs (see `--help` via argparse;
+  edit refuses ambiguity with exit 2, verify exits 1 on FAIL, render
+  exits 2 when no renderer is available).
 - `scripts/selftest.py` — end-to-end test on the bundled example: build,
   6 edit ops, untouched-slide proof, ambiguous-replace refusal,
   move/delete, diff, previews. Run it after any change.
