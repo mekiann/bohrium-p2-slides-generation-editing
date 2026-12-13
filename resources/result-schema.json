@@ -1,5 +1,5 @@
 {
-  "_comment": "result.json written to /app/output per case. Keep every field; use null/[] rather than omitting. Never invent scores.",
+  "_comment": "result.json written to /app/output per case. Keep every field; use null/[] rather than omitting. Never invent scores. Also include every output_contract field from /input/case.json verbatim (same names), filled with the real deliverable values.",
   "case_id": "<from /input/case.json>",
   "status": "complete|partial|failed",
   "task_summary": "<audience, slide limit, template, starting deck if any>",
@@ -11,7 +11,8 @@
     "evidence_map": "evidence-map.json",
     "verify_report": "verify-report.json",
     "change_log": "change-log.json (edit/adapt cases)",
-    "change_list_md": "change-list.md"
+    "change_list_md": "change-list.md",
+    "rendered_preview": "render/deck.pdf + render/slide-*.png (null + limitation if no renderer)"
   },
   "slides": [
     {
